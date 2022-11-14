@@ -1,0 +1,1 @@
+This is meant to be a starter page to list some differences between wasm-typescript-definition (this project) and the [typescript-definitions](https://github.com/arabidopsis/typescript-definitions) crate.
